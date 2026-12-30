@@ -1,6 +1,7 @@
 description: "AI assistant behavioral conventions and stances"
 kanons:
   - self::ai/communication/prefer-brevity
+  - self::ai/communication/clear-reports
   - self::ai/safety/processes
   - self::ai/coding/verify-before-use
   - self::ai/coding/prefer-reuse
